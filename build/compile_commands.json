@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/build",
+  "command": "C:\\Winlibs\\mingw64\\bin\\g++.exe  @CMakeFiles\\snake.dir\\includes_CXX.rsp -g -o CMakeFiles\\snake.dir\\src\\main.cpp.obj -c C:\\Users\\khair\\OneDrive\\Bureau\\ESIEE\\Projet_snake\\src\\main.cpp",
+  "file": "C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/src/main.cpp",
+  "output": "CMakeFiles/snake.dir/src/main.cpp.obj"
+}
+]

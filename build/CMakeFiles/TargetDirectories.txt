@@ -1,0 +1,5 @@
+C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/build/CMakeFiles/snake.dir
+C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/build/CMakeFiles/edit_cache.dir
+C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/build/CMakeFiles/rebuild_cache.dir
+C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/build/_deps/terminal_ctrl-build/CMakeFiles/edit_cache.dir
+C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/build/_deps/terminal_ctrl-build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/build/cmake_install.cmake",
+		"C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/build/_deps/terminal_ctrl-build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
