@@ -1,6 +1,11 @@
-struct Position {
-    int x;
-    int y;
-};
+#pragma once
 
-bool samePosition(Position a, Position b);
+struct Position {
+    int x=0;
+    int y=0;
+
+    //compare la position 
+    bool operator==(Position const &other) const{
+        return x == other.x && y == other.y;
+    }
+};
