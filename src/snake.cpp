@@ -1,6 +1,3 @@
-#include <chrono>
-#include <iostream>
-#include <thread>
 #include <terminal_ctrl.hpp>
 
 int snake(terminal_ctrl::KeyCode key, int x, int y) {
