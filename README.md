@@ -1,3 +1,3 @@
-A simple snake game that you can play on your terminal.
+A simple snake game that you can play on your terminal :)
 
-Enjoy :) !
+Enjoy !
