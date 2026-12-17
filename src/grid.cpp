@@ -6,10 +6,10 @@ Grid makeGrid(int width, int height){
     grid.height = height;
 
     //faux=pas de mur (on met un espace), vrai=mur (on met un 'o')
-    for(int i=00; i<width; i++){
+    for(int j=0; j<height; j++){
         std::vector<bool> line; //liste vide pour chaque colonne (pour stocker les vrai/faux)
         
-        for(int j=0; j<height; j++){
+        for(int i=0; i<width; i++){
             bool wall=false;
             
             if(i==0 || i==width-1 || j==0 || j==height-1){
@@ -30,5 +30,5 @@ bool wallHere(Grid grid, Position pos){
         return true;
     }
     
-    return grid.walls[pos.x][pos.y];
+    return grid.walls[pos.y][pos.x];
 }

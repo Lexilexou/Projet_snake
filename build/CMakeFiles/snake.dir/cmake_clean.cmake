@@ -1,6 +1,12 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/snake.dir/src/draw.cpp.obj"
+  "CMakeFiles/snake.dir/src/draw.cpp.obj.d"
+  "CMakeFiles/snake.dir/src/grid.cpp.obj"
+  "CMakeFiles/snake.dir/src/grid.cpp.obj.d"
   "CMakeFiles/snake.dir/src/main.cpp.obj"
   "CMakeFiles/snake.dir/src/main.cpp.obj.d"
+  "CMakeFiles/snake.dir/src/snake.cpp.obj"
+  "CMakeFiles/snake.dir/src/snake.cpp.obj.d"
   "libsnake.dll.a"
   "snake.exe"
   "snake.exe.manifest"
