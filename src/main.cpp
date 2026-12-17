@@ -3,16 +3,22 @@
 #include <optional>
 #include <thread>
 #include <terminal_ctrl.hpp>
+#include <ctime>
+#include <cstdlib>
 #include "grid.hpp"
 #include "snake.hpp"
 #include "draw.hpp"
+#include "food.hpp"
 
 int main() {
+    //initialise le hasard
+    std::srand(std::time(nullptr));
     Grid grid=makeGrid(20,10);
     Position start;
     start.x=10;
     start.y=5;
     Snake snake=makeSnake(start, 2);
+    Position food=spawnFood(grid, snake);
 
     //raw permet de lire les touches sans appuyer sur entree (utile que pour linux et mac)
     terminal_ctrl::RawModeGuard raw_mode {};
@@ -28,7 +34,8 @@ int main() {
         terminal_ctrl::clear_screen();
         terminal_ctrl::set_cursor_position(0, 0);
 
-        draw(grid, snake);
+        draw(grid, snake, food);
+        std::cout << "Score: " << snake.score << "\n";
         std::cout << "Appuyez sur Echap pour quitter\n";
 
         //lit les touches sans bloquer le jeu
@@ -50,7 +57,13 @@ int main() {
         if(wallHere(grid, next)){
             running=false;
         } else{
+            Position tail=snake.body.back();
             snake=moveSnake(snake);
+
+            if(snake.body[0]==food){
+                snake=growSnake(snake, tail);
+                food=spawnFood(grid, snake);
+            }
         }
 
         //vitesse du jeu
@@ -60,4 +73,5 @@ int main() {
     terminal_ctrl::restore_default_attributes();
     terminal_ctrl::set_cursor_visibility(true);
     terminal_ctrl::clear_screen();
+    std::cout << "Fin de la partie, score : " << snake.score << "\n";
 }

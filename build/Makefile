@@ -152,6 +152,30 @@ src/draw.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\snake.dir\build.make CMakeFiles/snake.dir/src/draw.cpp.s
 .PHONY : src/draw.cpp.s
 
+src/food.obj: src/food.cpp.obj
+.PHONY : src/food.obj
+
+# target to build an object file
+src/food.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\snake.dir\build.make CMakeFiles/snake.dir/src/food.cpp.obj
+.PHONY : src/food.cpp.obj
+
+src/food.i: src/food.cpp.i
+.PHONY : src/food.i
+
+# target to preprocess a source file
+src/food.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\snake.dir\build.make CMakeFiles/snake.dir/src/food.cpp.i
+.PHONY : src/food.cpp.i
+
+src/food.s: src/food.cpp.s
+.PHONY : src/food.s
+
+# target to generate assembly for a file
+src/food.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\snake.dir\build.make CMakeFiles/snake.dir/src/food.cpp.s
+.PHONY : src/food.cpp.s
+
 src/grid.obj: src/grid.cpp.obj
 .PHONY : src/grid.obj
 
@@ -236,6 +260,9 @@ help:
 	@echo ... src/draw.obj
 	@echo ... src/draw.i
 	@echo ... src/draw.s
+	@echo ... src/food.obj
+	@echo ... src/food.i
+	@echo ... src/food.s
 	@echo ... src/grid.obj
 	@echo ... src/grid.i
 	@echo ... src/grid.s

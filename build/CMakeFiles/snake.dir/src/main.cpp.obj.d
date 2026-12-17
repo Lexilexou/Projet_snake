@@ -490,4 +490,5 @@ CMakeFiles/snake.dir/src/main.cpp.obj: \
  C:\Users\khair\OneDrive\Bureau\ESIEE\Projet_snake\src\grid.hpp \
  C:\Users\khair\OneDrive\Bureau\ESIEE\Projet_snake\src\position.hpp \
  C:\Users\khair\OneDrive\Bureau\ESIEE\Projet_snake\src\snake.hpp \
- C:\Users\khair\OneDrive\Bureau\ESIEE\Projet_snake\src\draw.hpp
+ C:\Users\khair\OneDrive\Bureau\ESIEE\Projet_snake\src\draw.hpp \
+ C:\Users\khair\OneDrive\Bureau\ESIEE\Projet_snake\src\food.hpp

@@ -11,7 +11,7 @@ bool isBody(Snake snake, Position pos){
     return false;
 }
 
-void draw(Grid grid, Snake snake){
+void draw(Grid grid, Snake snake, Position food){
     for(int j=0; j<grid.height; j++){
         for(int i=0; i<grid.width; i++){
             Position pos;
@@ -24,7 +24,9 @@ void draw(Grid grid, Snake snake){
                 std::cout << 'A';
             } else if(isBody(snake, pos)){
                 std::cout << 'a';
-            } else{
+            } else if(pos==food){
+                std::cout << '*';
+            } else {
                 std::cout << ' ';
             }
         }

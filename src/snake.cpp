@@ -58,3 +58,18 @@ Snake changeDirection(Snake snake, Direction newDirection){
     snake.direction=newDirection;
     return snake;
 }
+
+bool isOnSnake(Snake snake, Position pos){
+    for(int i=0; i<snake.body.size(); i++){
+        if(snake.body[i]==pos){
+            return true;
+        }
+    }
+    return false;
+}
+
+Snake growSnake(Snake snake, Position tail){
+    snake.body.push_back(tail);
+    snake.score=snake.score+1;
+    return snake;
+}

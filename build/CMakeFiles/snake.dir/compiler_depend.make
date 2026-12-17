@@ -174,6 +174,96 @@ CMakeFiles/snake.dir/src/draw.cpp.obj: C:/Users/khair/OneDrive/Bureau/ESIEE/Proj
   C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/src/position.hpp \
   C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/src/snake.hpp
 
+CMakeFiles/snake.dir/src/food.cpp.obj: C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/src/food.cpp \
+  C:/Winlibs/mingw64/include/c++/16.2.0/backward/binders.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bit \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/alloc_traits.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/allocator.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/concept_check.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/cpp_type_traits.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/erase_if.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/exception.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/exception_defines.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/functional_hash.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/hash_bytes.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/invoke.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/iterator_concepts.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/max_size_type.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/memory_resource.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/memoryfwd.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/move.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/new_allocator.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/new_except.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/new_throw.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/predefined_ops.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/ptr_traits.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/range_access.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/ranges_base.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/ranges_cmp.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/ranges_util.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/requires_hosted.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/std_abs.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/stdexcept_throw.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/stdexcept_throwfwd.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/stl_algobase.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/stl_bvector.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/stl_construct.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/stl_function.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/stl_iterator.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/stl_iterator_base_funcs.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/stl_iterator_base_types.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/stl_pair.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/stl_uninitialized.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/stl_vector.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/uses_allocator.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/uses_allocator_args.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/utility.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/vector.tcc \
+  C:/Winlibs/mingw64/include/c++/16.2.0/bits/version.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/compare \
+  C:/Winlibs/mingw64/include/c++/16.2.0/concepts \
+  C:/Winlibs/mingw64/include/c++/16.2.0/cstddef \
+  C:/Winlibs/mingw64/include/c++/16.2.0/cstdlib \
+  C:/Winlibs/mingw64/include/c++/16.2.0/debug/assertions.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/debug/debug.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/ext/alloc_traits.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/ext/numeric_traits.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/ext/type_traits.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/initializer_list \
+  C:/Winlibs/mingw64/include/c++/16.2.0/limits \
+  C:/Winlibs/mingw64/include/c++/16.2.0/new \
+  C:/Winlibs/mingw64/include/c++/16.2.0/numbers \
+  C:/Winlibs/mingw64/include/c++/16.2.0/pstl/pstl_config.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/stdlib.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/tuple \
+  C:/Winlibs/mingw64/include/c++/16.2.0/type_traits \
+  C:/Winlibs/mingw64/include/c++/16.2.0/vector \
+  C:/Winlibs/mingw64/include/c++/16.2.0/x86_64-w64-mingw32/bits/c++allocator.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/x86_64-w64-mingw32/bits/c++config.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/x86_64-w64-mingw32/bits/cpu_defines.h \
+  C:/Winlibs/mingw64/include/c++/16.2.0/x86_64-w64-mingw32/bits/os_defines.h \
+  C:/Winlibs/mingw64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/limits.h \
+  C:/Winlibs/mingw64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/mm_malloc.h \
+  C:/Winlibs/mingw64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/stddef.h \
+  C:/Winlibs/mingw64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/syslimits.h \
+  C:/Winlibs/mingw64/x86_64-w64-mingw32/include/_mingw.h \
+  C:/Winlibs/mingw64/x86_64-w64-mingw32/include/_mingw_mac.h \
+  C:/Winlibs/mingw64/x86_64-w64-mingw32/include/_mingw_secapi.h \
+  C:/Winlibs/mingw64/x86_64-w64-mingw32/include/corecrt.h \
+  C:/Winlibs/mingw64/x86_64-w64-mingw32/include/corecrt_wstdlib.h \
+  C:/Winlibs/mingw64/x86_64-w64-mingw32/include/crtdefs.h \
+  C:/Winlibs/mingw64/x86_64-w64-mingw32/include/errno.h \
+  C:/Winlibs/mingw64/x86_64-w64-mingw32/include/limits.h \
+  C:/Winlibs/mingw64/x86_64-w64-mingw32/include/malloc.h \
+  C:/Winlibs/mingw64/x86_64-w64-mingw32/include/sec_api/stdlib_s.h \
+  C:/Winlibs/mingw64/x86_64-w64-mingw32/include/stddef.h \
+  C:/Winlibs/mingw64/x86_64-w64-mingw32/include/stdlib.h \
+  C:/Winlibs/mingw64/x86_64-w64-mingw32/include/vadefs.h \
+  C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/src/food.hpp \
+  C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/src/grid.hpp \
+  C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/src/position.hpp \
+  C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/src/snake.hpp
+
 CMakeFiles/snake.dir/src/grid.cpp.obj: C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/src/grid.cpp \
   C:/Winlibs/mingw64/include/c++/16.2.0/backward/binders.h \
   C:/Winlibs/mingw64/include/c++/16.2.0/bit \
@@ -735,6 +825,7 @@ CMakeFiles/snake.dir/src/main.cpp.obj: C:/Users/khair/OneDrive/Bureau/ESIEE/Proj
   C:/Winlibs/mingw64/x86_64-w64-mingw32/include/wtypes.h \
   C:/Winlibs/mingw64/x86_64-w64-mingw32/include/wtypesbase.h \
   C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/src/draw.hpp \
+  C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/src/food.hpp \
   C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/src/grid.hpp \
   C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/src/position.hpp \
   C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/src/snake.hpp
@@ -1114,11 +1205,15 @@ C:/Winlibs/mingw64/x86_64-w64-mingw32/include/consoleapi2.h:
 
 C:/Winlibs/mingw64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/avx512ifmavlintrin.h:
 
+C:/Winlibs/mingw64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/avx512fp16vlintrin.h:
+
 C:/Winlibs/mingw64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/syslimits.h:
 
 C:/Winlibs/mingw64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/limits.h:
 
 C:/Winlibs/mingw64/x86_64-w64-mingw32/include/sec_api/wchar_s.h:
+
+C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/src/food.hpp:
 
 C:/Winlibs/mingw64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/avxifmaintrin.h:
 
@@ -1332,6 +1427,8 @@ C:/Winlibs/mingw64/include/c++/16.2.0/bits/uniform_int_dist.h:
 
 C:/Winlibs/mingw64/include/c++/16.2.0/exception:
 
+C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/src/food.cpp:
+
 C:/Winlibs/mingw64/x86_64-w64-mingw32/include/wchar.h:
 
 C:/Winlibs/mingw64/include/c++/16.2.0/bits/ranges_algobase.h:
@@ -1441,6 +1538,16 @@ C:/Winlibs/mingw64/include/c++/16.2.0/bits/unicode.h:
 C:/Winlibs/mingw64/include/c++/16.2.0/bits/localefwd.h:
 
 C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/src/draw.hpp:
+
+C:/Winlibs/mingw64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/avx512ifmaintrin.h:
+
+C:/Winlibs/mingw64/x86_64-w64-mingw32/include/corecrt_stdio_config.h:
+
+C:/Winlibs/mingw64/include/c++/16.2.0/x86_64-w64-mingw32/bits/gthr-default.h:
+
+C:/Winlibs/mingw64/include/c++/16.2.0/bits/streambuf_iterator.h:
+
+C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/src/main.cpp:
 
 C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/src/draw.cpp:
 
@@ -1785,15 +1892,3 @@ C:/Winlibs/mingw64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/avx512fintrin.h:
 C:/Winlibs/mingw64/x86_64-w64-mingw32/include/wtypes.h:
 
 C:/Winlibs/mingw64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/avx512fp16intrin.h:
-
-C:/Winlibs/mingw64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/avx512fp16vlintrin.h:
-
-C:/Winlibs/mingw64/x86_64-w64-mingw32/include/corecrt_stdio_config.h:
-
-C:/Winlibs/mingw64/include/c++/16.2.0/x86_64-w64-mingw32/bits/gthr-default.h:
-
-C:/Winlibs/mingw64/include/c++/16.2.0/bits/streambuf_iterator.h:
-
-C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/src/main.cpp:
-
-C:/Winlibs/mingw64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/avx512ifmaintrin.h:

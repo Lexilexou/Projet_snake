@@ -22,5 +22,11 @@
   "command": "C:\\Winlibs\\mingw64\\bin\\g++.exe  @CMakeFiles\\snake.dir\\includes_CXX.rsp -g -o CMakeFiles\\snake.dir\\src\\draw.cpp.obj -c C:\\Users\\khair\\OneDrive\\Bureau\\ESIEE\\Projet_snake\\src\\draw.cpp",
   "file": "C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/src/draw.cpp",
   "output": "CMakeFiles/snake.dir/src/draw.cpp.obj"
+},
+{
+  "directory": "C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/build",
+  "command": "C:\\Winlibs\\mingw64\\bin\\g++.exe  @CMakeFiles\\snake.dir\\includes_CXX.rsp -g -o CMakeFiles\\snake.dir\\src\\food.cpp.obj -c C:\\Users\\khair\\OneDrive\\Bureau\\ESIEE\\Projet_snake\\src\\food.cpp",
+  "file": "C:/Users/khair/OneDrive/Bureau/ESIEE/Projet_snake/src/food.cpp",
+  "output": "CMakeFiles/snake.dir/src/food.cpp.obj"
 }
 ]
