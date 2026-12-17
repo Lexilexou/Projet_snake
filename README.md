@@ -1,1 +1,3 @@
-# Projet_snake
+A simple snake game that you can play on your terminal.
+
+Enjoy :) !
