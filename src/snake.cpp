@@ -1,11 +1,16 @@
-#include <terminal_ctrl.hpp>
+#include "snake.hpp"
 
-int snake(terminal_ctrl::KeyCode key, int x, int y) {
-    switch(key){
-        case(terminal_ctrl::KeyCode::KEY_UP): y+=1;
-        case(terminal_ctrl::KeyCode::KEY_DOWN): y-=1;
-        case(terminal_ctrl::KeyCode::KEY_LEFT): x-=1;
-        case(terminal_ctrl::KeyCode::KEY_RIGHT): x+=1;
-        default: break;
+Snake makeSnake(Position start, int size){
+    //initialisation des parametres
+    Snake snake;
+    snake.direction=Direction::right;
+    snake.score=0;
+
+    for(int i=0; i<size; i++){
+        Position segment;
+        segment.x=start.x-i;
+        segment.y=start.y;
+        snake.body.push_back(segment);
     }
+    return snake;
 }
