@@ -54,7 +54,7 @@ int main() {
         }
 
         Position next=nextHeadPosition(snake);
-        if(wallHere(grid, next)){
+        if(wallHere(grid, next)|| isOnSnake(snake, next)){
             running=false;
         } else{
             Position tail=snake.body.back();
@@ -73,5 +73,5 @@ int main() {
     terminal_ctrl::restore_default_attributes();
     terminal_ctrl::set_cursor_visibility(true);
     terminal_ctrl::clear_screen();
-    std::cout << "Fin de la partie, score : " << snake.score << "\n";
+    std::cout << "GAME OVER \n Score : " << snake.score << "\n";
 }
