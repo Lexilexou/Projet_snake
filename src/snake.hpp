@@ -11,3 +11,7 @@ struct Snake{
 };
 
 Snake makeSnake(Position start, int size);
+
+Position nextHeadPosition(Snake makeSnake);
+Snake moveSnake(Snake snake);
+Snake changeDirection(Snake snake, Direction newDirection);

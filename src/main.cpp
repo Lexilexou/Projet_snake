@@ -10,10 +10,9 @@
 int main() {
     Grid grid=makeGrid(20,10);
     Position start;
-    start.x=3;
-    start.y=7;
+    start.x=10;
+    start.y=5;
     Snake snake=makeSnake(start, 2);
-    draw(grid, snake);
 
     //raw permet de lire les touches sans appuyer sur entree (utile que pour linux et mac)
     terminal_ctrl::RawModeGuard raw_mode {};
@@ -27,14 +26,23 @@ int main() {
     while(running){
         //efface l'écran + met le curseur en haut à gauche
         terminal_ctrl::clear_screen();
-        terminal_ctrl::set_cursor_position(1, 1);
+        terminal_ctrl::set_cursor_position(0, 0);
 
+        draw(grid, snake);
         std::cout << "Appuyez sur Echap pour quitter\n";
 
         //lit les touches sans bloquer le jeu
         while (std::optional<terminal_ctrl::KeyCode> const key { terminal_ctrl::get_key_non_blocking() }) {
             if (*key == terminal_ctrl::KeyCode::KEY_ESCAPE) {
                 running=false;
+            } else if (*key == terminal_ctrl::KeyCode::KEY_UP || *key == terminal_ctrl::KeyCode::KEY_z) {
+                snake=changeDirection(snake, Direction::up);
+            } else if (*key == terminal_ctrl::KeyCode::KEY_DOWN || *key == terminal_ctrl::KeyCode::KEY_s) {
+                snake=changeDirection(snake, Direction::down);
+            } else if (*key == terminal_ctrl::KeyCode::KEY_LEFT || *key == terminal_ctrl::KeyCode::KEY_q) {
+                snake=changeDirection(snake, Direction::left);
+            } else if (*key == terminal_ctrl::KeyCode::KEY_RIGHT || *key == terminal_ctrl::KeyCode::KEY_d) {
+                snake=changeDirection(snake, Direction::right);
             }
         }
 
