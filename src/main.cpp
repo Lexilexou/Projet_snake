@@ -11,9 +11,33 @@
 #include "food.hpp"
 
 int main() {
+    int size;
+    std::cout << "Welcome ! \n Please choose the dimension of the board (press 1, 2 or 3): \n 1. Small (20x10) \n 2. Average (25x15) \n 3. Big (30x20) \n";
+    std::cin >> size;
+    
+    Grid grid;
+
+    switch(size){
+        case 1: {
+            grid=makeGrid(20,10);
+            break;
+        }
+        case 2: {
+            grid=makeGrid(25,15);
+            break;
+        }
+        case 3: {
+            grid=makeGrid(30,20);
+            break;
+        }
+        default: {
+            grid=makeGrid(25,15);
+            break;
+        }
+    }
+    
     //initialise le hasard
     std::srand(std::time(nullptr));
-    Grid grid=makeGrid(20,10);
     Position start;
     start.x=10;
     start.y=5;
@@ -73,5 +97,5 @@ int main() {
     terminal_ctrl::restore_default_attributes();
     terminal_ctrl::set_cursor_visibility(true);
     terminal_ctrl::clear_screen();
-    std::cout << "GAME OVER \n Score : " << snake.score << "\n";
+    std::cout << "GAME OVER \nScore : " << snake.score << "\n";
 }
